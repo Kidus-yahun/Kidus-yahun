@@ -27,6 +27,19 @@ class Kidus:
 
 ---
 
+### 🚀 Featured Projects
+
+<div align="center">
+  <a href="https://github.com/Kidus-yahun/past-exam-library"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Kidus-yahun&repo=past-exam-library&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=89DCEB&icon_color=89DCEB" height="130" alt="Past Exam Library" /></a>
+  <a href="https://github.com/Kidus-yahun/anti_phishing_extension"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Kidus-yahun&repo=anti_phishing_extension&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=89DCEB&icon_color=89DCEB" height="130" alt="Anti-Phish" /></a>
+</div>
+<div align="center">
+  <a href="https://github.com/Kidus-yahun/safe-horizons-website"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Kidus-yahun&repo=safe-horizons-website&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=89DCEB&icon_color=89DCEB" height="130" alt="Safe Horizons" /></a>
+  <a href="https://github.com/Kidus-yahun/Smart-Bus-Booking"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Kidus-yahun&repo=Smart-Bus-Booking&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=89DCEB&icon_color=89DCEB" height="130" alt="SmartBus" /></a>
+</div>
+
+---
+
 ### 🛠️ Languages & Tools
 
 <p align="center">
@@ -40,6 +53,9 @@ class Kidus:
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Kidus-yahun&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=89DCEB&icon_color=89DCEB" height="150" alt="GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kidus-yahun&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=89DCEB" height="150" alt="Top Languages" />
+</div>
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=Kidus-yahun&theme=tokyonight&hide_border=true&background=0D1117&ring=89DCEB&fire=89DCEB&currStreakLabel=89DCEB" height="150" alt="GitHub Streak" />
 </div>
 
 ---
