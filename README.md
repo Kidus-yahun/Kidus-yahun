@@ -34,7 +34,7 @@ class Kidus:
   <a href="https://github.com/Kidus-yahun/anti_phishing_extension"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Kidus-yahun&repo=anti_phishing_extension&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=89DCEB&icon_color=89DCEB" height="130" alt="Anti-Phish" /></a>
 </div>
 <div align="center">
-  <a href="https://github.com/Kidus-yahun/safe-horizons-website"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Kidus-yahun&repo=safe-horizons-website&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=89DCEB&icon_color=89DCEB" height="130" alt="Safe Horizons" /></a>
+  <a href="https://github.com/Kidus-yahun/Ethio-matrix"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Kidus-yahun&repo=Ethio-matrix&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=89DCEB&icon_color=89DCEB" height="130" alt="Ethio-Matrix" /></a>
   <a href="https://github.com/Kidus-yahun/Smart-Bus-Booking"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Kidus-yahun&repo=Smart-Bus-Booking&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=89DCEB&icon_color=89DCEB" height="130" alt="SmartBus" /></a>
 </div>
 
