@@ -30,7 +30,7 @@ class Kidus:
 ### 🚀 Featured Projects
 
 <div align="center">
-  <a href="https://github.com/Kidus-yahun/past-exam-library"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Kidus-yahun&repo=past-exam-library&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=89DCEB&icon_color=89DCEB" height="130" alt="Past Exam Library" /></a>
+  <a href="https://github.com/Kidus-yahun/past-exam-library"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Kidus-yahun&repo=past-exam-library&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=89DCEB&icon_color=89DCEB&v=2" height="130" alt="Past Exam Library" /></a>
   <a href="https://github.com/Kidus-yahun/anti_phishing_extension"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Kidus-yahun&repo=anti_phishing_extension&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=89DCEB&icon_color=89DCEB" height="130" alt="Anti-Phish" /></a>
 </div>
 <div align="center">
